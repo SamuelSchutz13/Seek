@@ -30,7 +30,7 @@ void linha() {
 void cabecalho(char titulo[]) {
     printf("\n");
     linha();
-    printf("|                    O P E N S E E K               |\n");
+    printf("|                    S E E K               |\n");
     printf("|             SISTEMA DE BUSCA INTELIGENTE         |\n");
     linha();
     printf("| %-48.48s |\n", titulo);
